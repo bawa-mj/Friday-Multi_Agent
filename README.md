@@ -63,7 +63,6 @@ Your messages, profile and resume text may be sent to Groq, and search queries t
 
 ## Future Improvements
 
-- Voice input and replies
 - Long-term memory
 - PDF question answering
 
