@@ -1,0 +1,9 @@
+python-dotenv
+langchain
+langchain-groq
+langchain-tavily
+langgraph
+pypdf
+yt-dlp
+streamlit
+pandas
